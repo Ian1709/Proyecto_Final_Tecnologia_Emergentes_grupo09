@@ -9,7 +9,7 @@
   "connections": [
     [ "dht:VCC", "esp:3V3", "red", [ "v0" ] ],
     [ "dht:GND", "esp:GND.1", "black", [ "v0" ] ],
-    [ "dht:SDA", "esp:D15", "green", [ "v0" ] ]
+    [ "esp:15", "dht:SDA", "green", [] ]
   ],
   "dependencies": {}
 }

@@ -102,6 +102,7 @@ void setup() {
   Serial.printf("Rango NORMAL: %.1f a %.1f C\n", LOWER_TEMP_THRESHOLD_C, UPPER_TEMP_THRESHOLD_C);
 
   dht.setup(DHT_PIN, DHTesp::DHT22);
+  delay(2000); // Tiempo de estabilizacion del sensor antes de la primera muestra.
   mqtt.setServer(MQTT_HOST, MQTT_PORT);
   mqtt.setBufferSize(256);
   connectWiFi();
